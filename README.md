@@ -1,6 +1,6 @@
 ﻿# LangChain Learning
 
-This repository is a hands-on collection of LangChain examples covering core concepts such as LLMs, chat models, embeddings, prompts, output parsing, structured outputs, chains, runnable components, and text splitting.
+This repository is a hands-on collection of LangChain examples covering core concepts such as LLMs, chat models, embeddings, prompts, output parsing, structured outputs, chains, runnable components, text splitting, and retrievers.
 
 The project is designed for learning and experimentation, with each folder focused on a specific LangChain capability.
 
@@ -16,6 +16,7 @@ The project is designed for learning and experimentation, with each folder focus
 - `08_Runnables/` - Runnable interfaces, composition patterns, and execution flow examples
 - `09_Document_Loader/` - Examples for loading CSV, PDF, text, and web documents
 - `10_text_splitting/` - Length-, text structure-, semantic-, and document structure-based text splitting examples
+- `11_retrievers/` - Vector store, Wikipedia, and maximal marginal relevance (MMR) retriever examples
 - `chatbot.py` - Simple interactive chatbot example using Hugging Face
 - `Social_Network_Ads.csv`, `Syllabus.pdf`, and `cricket.txt` - Sample files used by document-loader examples
 - `requirements.txt` - Python dependencies for the project
